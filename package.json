@@ -58,6 +58,6 @@
     "dayjs": "^1.11.20",
     "fs-extra": "^11.3.4",
     "pump": "^3.0.4",
-    "stream-json": "^2.1.0"
+    "stream-json": "^3.7.0"
   }
 }
